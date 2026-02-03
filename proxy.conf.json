@@ -1,0 +1,30 @@
+{
+    "/api/*":{
+        "target" : "http://localhost:8081",
+        "pathRewrite" : {
+            "^/api" : ""
+        }
+    },
+  "/urll/*": {
+    "target": "https://api.apilayer.com/email_verification",
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/urll": ""
+    },
+    "secure": true,
+    "headers": {
+      "apikey": "YpV83Os5zsEd8fiXc112HhwOgq0l9Nx5"
+    }
+  },
+  "/urlp/*": {
+    "target": "https://api.apilayer.com/number_verification",
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/urlp": ""
+    },
+    "secure": true,
+    "headers": {
+      "apikey": "8XFcppcZ70vZlAWT1UG090tBrHNWNHIl"
+    }
+  }
+}
